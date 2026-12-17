@@ -13,8 +13,8 @@ type: заметка
 # Гайд — Лук (Allyria)
 
 > [!info] Что это и насколько актуально
-> Конспект [гугл-дока Allyria](https://docs.google.com/document/d/1GwcOMFMMJj9eHrsYp-OVtddBxfQhNOjAzmV1eOkmiAk/edit) (глобал, PvE). **Актуальный**: последнее обновление 21.11.2026, автор правит док раз в несколько дней и ведёт changelog. Автор — с сервера глобала, у него World First HM Kromede на Луке.
-> Часть дока — картинки (макрос, доски Дэваниона, таблица стигм, крылья, титулы), их в конспекте нет. Смотри в самом доке.
+> Конспект [гугл-дока Allyria](https://docs.google.com/document/d/1GwcOMFMMJj9eHrsYp-OVtddBxfQhNOjAzmV1eOkmiAk/edit) (глобал, PvE). **Актуальный**: последнее обновление дока 25.11.2026 (добавлен 5-й слот стигм и новая картинка ротации), автор правит док раз в несколько дней и ведёт changelog. У автора World First HM Kromede на Луке.
+> Часть дока — картинки (макрос, доски Дэваниона, таблица стигм, крылья, титулы), их в конспекте нет. Смотри в самом доке. Брейкпоинты стигм (5/10/15/20) дополнены по базе `shugo.gg`.
 > Применимо к: [[Персонажи|Nill]]. Арканы — в [[Арканы — Лук]].
 
 ## Уровни скиллов
@@ -56,17 +56,33 @@ type: заметка
 | <abbr title="Снятие шока">Defiance</abbr> | Красный > Жёлтый > Синий | |
 | <abbr title="Поражающая стрела">Suppressing Arrow</abbr> | Жёлтый > Зелёный | В PvE не используется |
 
-## Стигмы
+## Стигмы (5 слотов, апдейт 25.11.2026)
 
-- **Всегда:** <abbr title="Сила Байзела">Vaizel's Authority</abbr> (главный бафф) → <abbr title="Благословенный лук">Bow of Blessing</abbr> → <abbr title="Поддерживающий огонь">Supporting Fire</abbr>.
-- **Флекс (4-й слот):** <abbr title="❓ скорее всего Arrow Storm — Ураган стрел">Arrow Rain</abbr> (брейк/AoE) / <abbr title="Стрела грифона">Griffon Arrow</abbr> (дот, урон) / <abbr title="Дыхание Матери-Природы">Mother Nature</abbr> (выживаемость) / <abbr title="Внезапный толчок">Kick</abbr> (мобильность).
-- 4 слота открываются только на 45.
+- **Основная пятёрка PvE (по приоритету Allyria):**
+  1. **<abbr title="Сила Байзела">Vaizel's Authority</abbr>** — главный бафф
+  2. **<abbr title="Благословенный лук">Bow of Blessing</abbr>** — второй бафф
+  3. **<abbr title="Поддерживающий огонь">Supporting Fire</abbr>** — третий бафф
+  4. **<abbr title="Стрела грифона">Griffon Arrow</abbr>** — ДПС / дот (+20 стаггера)
+  5. **<abbr title="Взрывная стрела">Explosive Arrow</abbr>** — 5-я стигма в PvE на урон (+20 стаггера)
+- **Флекс-замены (вместо 4-й или 5-й):** <abbr title="Ураган стрел">Arrow Storm</abbr> (брейк — 50 стаггера / AoE), <abbr title="Дыхание Матери-Природы">Mother Nature's Breath</abbr> (выживаемость), <abbr title="Внезапный толчок">Ambush Kick</abbr> (мобильность).
+- Все 5 слотов открываются только на 45 уровне (после патча 25.11).
+
+### Очередность прокачки стигм (по брейкпоинтам 5 / 10 / 15 / 20)
+
+Останавливаться всегда кратно 5 (тиры стоят 5 / 10 / 20 / 40 осколков):
+
+1. **Все 5 стигм → `5` ур.** — у <abbr title="Взрывная стрела">Explosive Arrow</abbr> кд падает с 45 с до 30 с, у <abbr title="Поддерживающий огонь">Supporting Fire</abbr> +25% к шансу выстрела орба.
+2. **<abbr title="Сила Байзела">Vaizel's Authority</abbr> → сразу `20` ур.** — ключевой паверспайк: криты получают 50% шанс срезать кд всех скиллов на 1 с.
+3. **<abbr title="Благословенный лук">Bow of Blessing</abbr> и <abbr title="Поддерживающий огонь">Supporting Fire</abbr> → `15` ур.**, затем **<abbr title="Стрела грифона">Griffon Arrow</abbr> → `15` ур.** — <abbr title="Поддерживающий огонь">Supporting Fire</abbr> на 15 режет кд на 30 с (синхронится с Vaizel), <abbr title="Стрела грифона">Griffon Arrow</abbr> на 15 даёт доп. бурст *Enhanced Crimson Flames*.
+4. **<abbr title="Взрывная стрела">Explosive Arrow</abbr> → `15` ур.** — на 10 +10% урона по замедленной/обездвиженной цели, на **15** — гарантированный крит.
+5. **Финиш до `20` ур.:** <abbr title="Поддерживающий огонь">Supporting Fire</abbr> 20 (орб всегда критует → помогает откатам Vaizel) → <abbr title="Стрела грифона">Griffon Arrow</abbr> 20 (тики дота вдвое чаще) → <abbr title="Благословенный лук">Bow of Blessing</abbr> 20 → <abbr title="Взрывная стрела">Explosive Arrow</abbr> 20 (ещё +20% по Slow/Root).
 
 ## Макрос
 
-- **Не в макросе:** <abbr title="Помечающий выстрел">Marking Shot</abbr> (не спамить, ещё и вызывает принудительные прыжки), <abbr title="Поражающая стрела">Suppressing Arrow</abbr>, <abbr title="Взрывной капкан">Explosion Trap</abbr>, <abbr title="Дыхание Матери-Природы">Mother Nature</abbr>.
+- **Не в макросе:** <abbr title="Помечающий выстрел">Marking Shot</abbr> (не спамить, ещё и вызывает принудительные прыжки), <abbr title="Поражающая стрела">Suppressing Arrow</abbr>, <abbr title="Взрывной капкан">Explosion Trap</abbr>, <abbr title="Дыхание Матери-Природы">Mother Nature's Breath</abbr>.
+- **5-я стигма (<abbr title="Взрывная стрела">Explosive Arrow</abbr>):** идёт в боевой макрос / ротацию вместе с <abbr title="Стрела грифона">Griffon Arrow</abbr> и тремя бафф-стигмами (при наличии фазы стаггера можно придерживать под брейк, как и Griffon).
 - <abbr title="Град из стрел">Scattershot</abbr> — в макрос только с +16.
-- Сам макрос в доке картинкой.
+- Сам макрос в доке картинкой (обновлён 25.11.2026 под 5-й слот).
 
 ## Стаггер
 
@@ -78,6 +94,7 @@ type: заметка
 - Белые: Attack > Crit > HP > Defense > Crit Defense > MP.
 - Иногда выгоднее синий, если он доводит активку до 8/12/16/20.
 - Сброс доски стоит кину.
+- **Божественные статы для пантеона / браслета (апдейт Allyria, приоритет на урон):** `Wisdom > Destruction > Time > Illusion > Death > Justice > Freedom > Space > Life > Destiny` (`Illusion` [CDR] поднялся выше `Death` [Крит]).
 
 ## Генусы (особенности Лука)
 

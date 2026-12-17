@@ -14,7 +14,7 @@ type: заметка
 
 > [!info] Что это
 > Конспект видео «How I MVP every dungeon on a tank | Templar PVE Guide» по автосубтитрам. Названия скиллов — как в клиенте (EN). Номера специализаций — это позиции в окне скилла, автор показывает их на экране. Пункты с «❓» в субтитрах не разобрать, сверь с видео.
-> Применимо к: [[Персонажи|Микрозаймик]]
+> Применимо к: [[Персонажи|Микрозаймик]]. Арканы — в [[Арканы — Темплар]].
 
 ## Настройки
 
@@ -26,19 +26,19 @@ type: заметка
 
 ## Скиллы и специализации
 
-| Скилл | Уровень | До 16 | На 16 | На 20 |
-| --- | :-: | --- | --- | --- |
-| <abbr title="Суд">Judgment</abbr> | 20 | 3, 4 | 3, 5 | Все три |
-| <abbr title="Жестокий удар">Vicious Strike</abbr> | 20 | 3, 4 (multi-hit, кд Winging Strike ❓) | 4, 5 | 3, 4, 5 |
-| <abbr title="Град ударов">Pummel</abbr> | 20 | 3, 4 | 4, 5 | 3, 4, 5 |
-| <abbr title="Кровавая месть">Punishment</abbr> | 20 | 2, 3 | 3, 5 (гарант. крит) | 2, 3, 5 |
-| <abbr title="Кара хранителя">Warding Strike</abbr> | ❓ | 1, 3 | 1, 5 | — |
-| <abbr title="Удар щитом">Shield Smite</abbr> | — | 3, 4 | — | — |
-| <abbr title="Ловушка">Poach</abbr> | — | 1, 4 | — | — |
-| <abbr title="Удар щитом">Shield Rush</abbr> | — | 2, 4 | — | — |
-| <abbr title="Удар изнеможения">Debilitating Smash</abbr> | — | 2, 4 | — | — |
-| <abbr title="Снятие шока">Defiance</abbr> | — | 2, 3 | 3, 5 (5 вместо 2) | — |
-| ❓ (не расслышано) | — | 3, 4 | — | — |
+| Скилл                                                    | Уровень | До 16                                                        | На 16               | На 20   |
+| -------------------------------------------------------- | :-----: | ------------------------------------------------------------ | ------------------- | ------- |
+| <abbr title="Суд">Judgment</abbr>                        |   20    | 3, 4                                                         | 3, 5                | Все три |
+| <abbr title="Жестокий удар">Vicious Strike</abbr>        |   20    | 3, 4 (кд <abbr title="Кара хранителя">Warding Strike</abbr>) | 4, 5                | 3, 4, 5 |
+| <abbr title="Град ударов">Pummel</abbr>                  |   20    | 3, 4                                                         | 4, 5                | 3, 4, 5 |
+| <abbr title="Кровавая месть">Punishment</abbr>           |   20    | 2, 3                                                         | 3, 5 (гарант. крит) | 2, 3, 5 |
+| <abbr title="Кара хранителя">Warding Strike</abbr>       |    —    | 1, 3                                                         | 1, 5                | —       |
+| <abbr title="Удар щитом">Shield Smite</abbr>             |    —    | 3, 4                                                         | —                   | —       |
+| <abbr title="Ловушка">Poach</abbr>                       |    —    | 1, 4                                                         | —                   | —       |
+| <abbr title="Удар щитом">Shield Rush</abbr>              |    —    | 2, 4                                                         | —                   | —       |
+| <abbr title="Удар изнеможения">Debilitating Smash</abbr> |    —    | 2, 4                                                         | —                   | —       |
+| <abbr title="Снятие шока">Defiance</abbr>                |    —    | 2, 3                                                         | 3, 5 (5 вместо 2)   | —       |
+| Annihilate                                               |    —    | 3, 4                                                         | —                   | —       |
 
 - **<abbr title="Сияющий клинок">Flash Rampage</abbr>** не берём: урона почти нет.
 - **<abbr title="Суд">Judgment</abbr>** — около 35–40% всего урона с 16 уровня, главный приоритет.
@@ -74,11 +74,11 @@ type: заметка
 
 ## Макрос
 
-| Часть | Скиллы по порядку |
-| --- | --- |
-| 1 | <abbr title="Суд">Judgment</abbr> → <abbr title="Провокация">Taunt</abbr> |
-| 2 | <abbr title="Удар щитом">Shield Smite</abbr> → <abbr title="Суд">Judgment</abbr> → <abbr title="Кара хранителя">Warding Strike</abbr> → <abbr title="Град ударов">Pummel</abbr> |
-| 3 | <abbr title="Провокация">Taunt</abbr> → <abbr title="Удар изнеможения">Debilitating Smash</abbr> → <abbr title="Истребление">Annihilate</abbr> |
+| Часть | Скиллы по порядку                                                                                                                                                               |
+| ----- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| 1     | <abbr title="Суд">Judgment</abbr> → <abbr title="Провокация">Taunt</abbr>                                                                                                       |
+| 2     | <abbr title="Удар щитом">Shield Smite</abbr> → <abbr title="Суд">Judgment</abbr> → <abbr title="Кара хранителя">Warding Strike</abbr> → <abbr title="Град ударов">Pummel</abbr> |
+| 3     | <abbr title="Провокация">Taunt</abbr> → <abbr title="Удар изнеможения">Debilitating Smash</abbr> → <abbr title="Истребление">Annihilate</abbr>                                  |
 
 - <abbr title="Провокация">Taunt</abbr> стоит после <abbr title="Суд">Judgment</abbr>, чтобы <abbr title="Суд">Judgment</abbr> всегда был в приоритете. На <abbr title="Провокация">Taunt</abbr> 20 аптайм дебаффа и так почти 100%.
 - <abbr title="Удар щитом">Shield Smite</abbr> первым, потому что у него кд короче.
