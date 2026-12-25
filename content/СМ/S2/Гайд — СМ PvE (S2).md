@@ -8,18 +8,19 @@ tags:
   - pve
   - season2
 source:
+  - https://www.youtube.com/watch?v=33TlQrGrPrI
+  - https://questlog.gg/aion-2/en/character-builder/FireScorpionAndTheFocusedNature?build-id=122533
   - https://www.youtube.com/watch?v=suFBgARIGBE
   - https://guidemmo.com/guide-spirit-master-aion-2/
 type: заметка
-updated: 2026-12-20
+updated: 2026-12-25
 ---
 
 # Гайд — СМ PvE (Season 2)
 
-> [!warning] Предварительно / Тест
-> Черновой разбор под **Season 2 (16.12.2026)** по [гайду мейнера СМа IruMinaTi](https://www.youtube.com/watch?v=suFBgARIGBE) ([текстовая версия](https://guidemmo.com/guide-spirit-master-aion-2/)) с проверкой по официальному патчноуту от 16 декабря.
-> **Про макрос (спорный момент):** у IruMinaTi сам макрос ещё в тесте (он пробует выносить `Dimensional Control`, баффы и `Rapid Scattershot` из макроса), но по опыту мейнеров-СМов при выносе части кнопок могут ехать тайминги и проседать ДПС по сравнению со старой схемой полного макроса. Оба варианта оставлены ниже для проверки на кукле.
-> Применимо к: [[Персонажи|Higgs]]. Арканы — в [[Арканы — СМ]].
+> [!info] Источники (Grobs + IruMinaTi)
+> Разбор под **Season 2 (16.12.2026)** по видео [Grobs — Spiritmaster Season 2 Guide](https://www.youtube.com/watch?v=33TlQrGrPrI) ([Questlog-билд](https://questlog.gg/aion-2/en/character-builder/FireScorpionAndTheFocusedNature?build-id=122533)) и [гайду IruMinaTi](https://www.youtube.com/watch?v=suFBgARIGBE) ([текст](https://guidemmo.com/guide-spirit-master-aion-2/)) с проверкой всех цифр по официальному патчноуту от 16 декабря.
+> Применимо к: [[Персонажи|Higgs]]. Арканы — в [[СМ/S2/Арканы — СМ|Арканы — СМ (S2)]].
 
 ## Ключевые изменения Season 2 (16.12.2026)
 
@@ -32,9 +33,10 @@ updated: 2026-12-20
 
 ## Скиллы и специализации (S2)
 
-> [!note] Набор до 20 уровня
-> Схема для главных скиллов: **10 база + 4 Daevanion + 4 Арканы + 2 кольца = 20**.
-> Главная пара в 20: **Elemental Fusion** и **Combustion**. Третьим скиллом в 20 (при наличии ресурсов на арканы/кольца) тянем **Summon: Fire Spirit**.
+> [!note] Правило Grobs по уровням скиллов (только 3 активки в 20!)
+> - В **20 ур.** тянем **ТОЛЬКО 3 активных скилла**: ![[combustion.webp|22]] **Combustion**, ![[summon-fire-spirit.webp|22]] **Summon: Fire Spirit** и ![[elemental-fusion.webp|22]] **Elemental Fusion**.
+> - Все остальные активки `Grobs` держит на **12 ур.**, а все оставшиеся очки и роллы аркан сливает в **4 пассивки** (`Spirit Strike` > `Element Unification` > `Spirit's Descent` > `Mental Focus`).
+> - Схема до 20: **10 база + 4 Daevanion + 4 Арканы + 2 кольца = 20** *(либо для твина без крафтовых колец — все 3 активки на Весах `Scales`, см. [[СМ/S2/Арканы — СМ|Арканы — СМ]])*.
 
 | Скилл | Цель | Специализации (12 / 16 / 20) | Заметки S2 |
 | --- | :-: | --- | --- |
@@ -67,13 +69,16 @@ updated: 2026-12-20
 | ![[flame-blessing.webp\|22]] **<abbr title="Благословение пламени">Flame Blessing</abbr>** | **15+** | На 15 ур. `+10% Critical Damage Boost` |
 | ![[jointstrike-destructive-attack.webp\|22]] **<abbr title="Кооперация: Наступление погибели">Jointstrike: Destructive Attack</abbr>** | **20** | Сбрасывает КД двух других скиллов при 20 ур. |
 
-## Макросы и ротация (Тест)
+## Макросы и ротация (Grobs + IruMinaTi)
 
-> [!tip] Как проверять на практике
-> 1. **Вариант IruMinaTi (внутриигровой макрос на ПКМ + зажатый ЛКМ, 3 духа: Огонь, Вода, Земля):**
->    - В макросе (задержка `10 мс`): ![[elemental-fusion.webp|22]] `Elemental Fusion` → ![[jointstrike-corrode.webp|22]] `Jointstrike: Corrode` → ![[flame-blessing.webp|22]] `Flame Blessing` + основная цепь.
->    - Опционально выносить в ручной прожим: ![[dimensional-control.webp|22]] `Dimensional Control`, баффы и ![[rapid-scattershot.webp|22]] `Rapid Scattershot` (под стаггер).
-> 2. **Альтернатива (старая 2-макросная схема из S1):**
->    - Если при выносе кнопок сбиваются тайминги и проседает ДПС на кукле/боссе — оставлять **полный старый макрос** с ручными баффами перед пулом ([[Гайд — СМ PvE|см. S1]]).
+> [!tip] Стили макроса в S2 (тест 3 vs 4 духов)
+> 1. **Свой рабочий вариант (3 духа в столбике с `Dimensional Control`):**
+>    - В начале боя жмутся ручные бурсты + ![[summon-ancient-spirit.webp|22]] `Ancient Spirit`, затем зажимается макрос.
+>    - ![[dimensional-control.webp|22]] `Dimensional Control` стоит в столбике с 3 духами: бафф срабатывает на старте, потом через 30с, и снова откатывается ровно к откату основных бурстов — не простаивает и идеально стакается. *(Остаётся потестить 3 vs 4 духов на кукле).*
+> 2. **Схема Grobs (проверено по транскрипту 16:12–18:08):**
+>    - В итоге `Grobs` пришёл к тому, что баффы (![[enhance-spirits-benediction.webp|22]] `Spirit's Benediction`, ![[flame-blessing.webp|22]] `Flame Blessing`), ![[summon-ancient-spirit.webp|22]] `Ancient Spirit` и ![[dimensional-control.webp|22]] `Dimensional Control` **отлично работают внутри макроса**.
+>    - **Вне макроса (строго руками)** он держит только 2 кнопки: ![[jointstrike-corrode.webp|22]] **`Jointstrike: Corrode`** *(для ровного аптайма)* и ![[jointstrike-destructive-attack.webp|22]] **`Destructive Attack`** *(нужно заряжать до максимума — **никогда не пихать в макрос!**)*.
+> 3. **Полный макрос (IruMinaTi / S1):**
+>    - Вариант **IruMinaTi** (3 духа, `10 мс`): ![[elemental-fusion.webp|22]] `Elemental Fusion` → ![[jointstrike-corrode.webp|22]] `Jointstrike: Corrode` → ![[flame-blessing.webp|22]] `Flame Blessing` + цепь духов. *(Либо [Questlog Grobs](https://questlog.gg/aion-2/en/character-builder/FireScorpionAndTheFocusedNature?build-id=122533)).*
 
 См. также: [[Арканы — СМ]], [[Гайд — СМ PvE|Старый гайд (S1)]], [[Персонажи]]

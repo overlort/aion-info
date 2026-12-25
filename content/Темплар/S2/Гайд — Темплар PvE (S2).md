@@ -39,11 +39,11 @@ updated: 2026-12-17
 
 | Скилл | Приоритет | До 16 | На 16 | На 20 | Заметки S2 |
 | --- | :-: | --- | --- | --- | --- |
-| **![[judgment.webp\|22]] <abbr title="Суд">Judgment</abbr>** | **20** | 3, 4 | **3, 5** | 3, 4, 5 | **Руна 3:** +25–100% урона в серии (окно 3с); **Руна 4:** +30% Skill Crit (было гарант. крит); **Руна 5:** +2 каста подряд + `Power of Judgment` |
-| **![[punishment.webp\|22]] <abbr title="Кровавая месть">Punishment</abbr>** | **20** | 2, 3 | 3, 5 | 2, 3, 5 | **Мгновенный каст**; **Руна 3:** +50% Multi-Hit |
-| **![[pummel.webp\|22]] <abbr title="Град ударов">Pummel</abbr>** | **20** | 3, 4 | 4, 5 | 3, 4, 5 | Важный филлер между окнами `Judgment` |
-| **Annihilate** | **16–20** | 3, 4 | — | — | В S2 (Xia) роль филлера выросла, держим прокачанным |
-| **![[vicious-strike.webp\|22]] <abbr title="Жестокий удар">Vicious Strike</abbr>** | **16–20** | 3, 4 | 4, 5 | 3, 4, 5 | Руна 4 режет КД `Warding Strike` на 1с |
+| **![[judgment.webp\|22]] <abbr title="Суд">Judgment</abbr>** | **20 (#1)** | 3, 4 | **3, 5** | 3, 4, 5 *(или 2, 3, 5 при капе крита 50%)* | **Руна 3:** +25–100% урона в серии (окно 3с); **Руна 4:** +30% Skill Crit; **Руна 5:** +2 каста подряд + `Power of Judgment` |
+| **![[annihilate.webp\|22]] <abbr title="Истребление">Annihilate</abbr>** | **20 (#2)** | 3, 4 | — | — | **2-й скилл в 20 по Xia** (на Свитке); брать руну `+100%` по целям с иммуном к контролю (боссы!) |
+| **![[pummel.webp\|22]] <abbr title="Град ударов">Pummel</abbr>** | **20 (#3)** | 3, 4 | 4, 5 | 3, 4, 5 | **3-й скилл в 20 по Xia** (на Компасе, не конфликтует со Свитком) |
+| **![[punishment.webp\|22]] <abbr title="Кровавая месть">Punishment</abbr>** | **16** *(низк. приоритет)* | 2, 3 | 3, 5 | — | **Мгновенный каст**; урон понерфлен, в S2 по Xia/NoBS выше 16 не приоритет (чисто бафф `+20% PvE Dmg`) |
+| **![[vicious-strike.webp\|22]] <abbr title="Жестокий удар">Vicious Strike</abbr>** | **16** *(низк. приоритет)* | 3, 4 | — | — | По Xia 4-я руна (`−1с Warding Strike`) устарела, в 20 тянуть не обязательно |
 | **![[shield-smite.webp\|22]] <abbr title="Удар щитом">Shield Smite</abbr>** | — | 3, 4 | — | — | КД 7с; теперь **сбрасывает КД `Judgment`** |
 | **![[warding-strike.webp\|22]] <abbr title="Кара хранителя">Warding Strike</abbr>** | — | 1, 3 | 1, 5 | — | КД 45с, больше не прокает `Judgment` |
 | **![[poach.webp\|22]] <abbr title="Ловушка">Poach</abbr>** | — | 1, 4 | — | — | |
@@ -66,14 +66,16 @@ updated: 2026-12-17
 - **В S2 особенно важны оба щита-триггера:** **![[shield-of-protection.webp|22]] <abbr title="Щит спасения">Shield of Protection</abbr>** (руна 3 на блоке сбрасывает `Judgment` и даёт +1 заряд с руной 4) и **![[doom-shield.webp|22]] <abbr title="Щит погибели">Doom Shield</abbr>** (сбрасывает КД `Judgment` на 5с) — делят флекс-слоты с **![[battlefield-banner.webp|22]] <abbr title="Боевое знамя">Battlefield Banner</abbr>**.
 - *5-й слот стигмы* позволяет держать и `Battlefield Banner`, и оба щита/сейв одновременно.
 
-## Макрос и ротация S2
+## Ротация и макрос S2 (по транскрипту Xia)
 
-В S2 простой АФК-макрос без блоков сильно теряет ДПС, потому что именно **активный блок** (`Shield of Protection`), **`Shield Smite`** и **`Doom Shield`** дают стаки/сбросы на серию из **5× ![[judgment.webp|22]] <abbr title="Суд">Judgment</abbr>**.
+- **Опенер и цикл (Xia):** пре-бафф ![[noble-armor.webp|22]] `Noble Armor` + ![[battlefield-banner.webp|22]] `Banner` → **Блок 1-й атаки босса** → 5× ![[judgment.webp|22]] `Judgment` → ![[shield-smite.webp|22]] `Shield Smite` → `Judgment` → ![[doom-shield.webp|22]] `Doom Shield` → `Judgment` → `Shield Smite` → `Judgment` → снова **Блок** → 5× `Judgment`.
+- **Ориентир в бою:** вокруг перса горят **4 сигила** — значит стаки 3-й руны `Judgment` на максимуме. Когда `Judgment` кончился — ловишь блоком следующую атаку босса.
+- **Про макрос (4+4 слота, база под перенос с S1):**
 
 | Часть / Кнопка | Скиллы | Примечание |
 | --- | --- | --- |
-| **Макрос (база)** | ![[judgment.webp\|22]] <abbr title="Суд">Judgment</abbr> → ![[shield-smite.webp\|22]] <abbr title="Удар щитом">Shield Smite</abbr> → ![[taunt.webp\|22]] <abbr title="Провокация">Taunt</abbr> → ![[pummel.webp\|22]] <abbr title="Град ударов">Pummel</abbr> → ![[annihilate.webp\|22]] <abbr title="Истребление">Annihilate</abbr> | `Judgment` первым, чтобы сразу сливать серию из 3–5 стаков |
-| **Макрос (хвост / 2-я строка)** | ![[punishment.webp\|22]] <abbr title="Кровавая месть">Punishment</abbr> → ![[warding-strike.webp\|22]] <abbr title="Кара хранителя">Warding Strike</abbr> → ![[debilitating-smash.webp\|22]] <abbr title="Удар изнеможения">Debilitating Smash</abbr> | Мгновенный `Punishment` теперь спокойно крутится по КД |
+| **Макрос (столбик 1, 4 кнопки)** | ![[judgment.webp\|22]] <abbr title="Суд">Judgment</abbr> → ![[shield-smite.webp\|22]] <abbr title="Удар щитом">Shield Smite</abbr> → ![[taunt.webp\|22]] <abbr title="Провокация">Taunt</abbr> → ![[pummel.webp\|22]] <abbr title="Град ударов">Pummel</abbr> | `Judgment` первым, чтобы сразу сливать серию из 3–5 стаков |
+| **Макрос (столбик 2, 4 кнопки)** | ![[annihilate.webp\|22]] <abbr title="Истребление">Annihilate</abbr> → ![[punishment.webp\|22]] <abbr title="Кровавая месть">Punishment</abbr> → ![[warding-strike.webp\|22]] <abbr title="Кара хранителя">Warding Strike</abbr> → ![[debilitating-smash.webp\|22]] <abbr title="Удар изнеможения">Debilitating Smash</abbr> | `Annihilate` и мгновенный `Punishment` крутятся по КД |
 | **Руками** | ![[shield-of-protection.webp\|22]] <abbr title="Щит спасения">Shield of Protection</abbr> / Блок, ![[doom-shield.webp\|22]] <abbr title="Щит погибели">Doom Shield</abbr>, ![[battlefield-banner.webp\|22]] <abbr title="Боевое знамя">Battlefield Banner</abbr>, ![[noble-armor.webp\|22]] <abbr title="Благородные доспехи">Noble Armor</abbr> | Блокируешь атаки босса → сразу сливаешь новую серию `Judgment` |
 
 См. также: [[Гайд — Темплар PvE|Старый гайд (S1)]], [[Арканы — Темплар]], [[Персонажи]]
